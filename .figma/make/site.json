@@ -1,0 +1,10 @@
+{
+  "description": "Explore signature cupcakes, browse customer favorites, and order custom cakes for events from a joyful boutique bakery, with fresh flavors and convenient shop details.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
